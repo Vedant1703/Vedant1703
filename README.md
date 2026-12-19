@@ -89,3 +89,11 @@ Helps beginners find open-source projects that fit them: AI-scored recommendatio
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Vedant1703&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vedant1703/Vedant1703/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vedant1703/Vedant1703/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Vedant1703/Vedant1703/output/github-snake.svg" />
+</picture>
